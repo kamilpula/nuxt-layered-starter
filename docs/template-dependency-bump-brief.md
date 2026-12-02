@@ -42,40 +42,40 @@ These are not done in the reference repo, but are better for a fresh template:
 
 Reference repo `develop` versions (known to work together):
 
-| Area | Package | Version |
-| --- | --- | --- |
-| Runtime | node | 26.12.1 |
-| Package manager / monorepo | pnpm / turbo | 10.25.0 / 2.10.5 |
-| Framework | nuxt | 4.6.4 |
-| | vue + all `@vue/*` (override) | 3.5.44 (see section 6) |
-| | vue-router (override + direct) | 5.4.0 |
-| | unhead / @unhead/vue (override) | 3.4.3 |
-| Build | vite | 8.3.5 |
-| | @vitejs/plugin-vue (override) | 6.0.10 |
-| Types | typescript (override) | 6.0.3 |
-| | vue-tsc | 3.3.7 |
-| | @types/node | 26.1.2 |
-| Styling | tailwindcss / @tailwindcss/vite | 4.3.3 |
-| | tailwind-merge / clsx / class-variance-authority | 3.6.0 / 2.1.1 / 0.7.1 |
-| UI (shadcn-vue stack) | reka-ui | 2.10.1 |
-| | vue-sonner / vaul-vue | 2.0.9 / 0.4.1 |
-| | @tanstack/vue-table / @tanstack/vue-virtual | 8.21.3 / 3.13.33 |
-| | @internationalized/date / @internationalized/number | 3.12.2 / 3.6.7 |
-| Nuxt modules | @nuxt/icon / @nuxt/image / @nuxt/fonts | 2.3.1 / 2.0.0 / 0.14.0 |
-| | @nuxtjs/color-mode | 4.0.1 |
-| | @nuxtjs/i18n | 10.5.0 |
-| | nuxt-viewport | 2.4.0 |
-| | nuxt-layers-utils | 0.3.1 |
-| | @nuxt/devtools (override) | 3.4.1 |
-| State / utils | pinia / @pinia/nuxt / pinia-plugin-persistedstate | 4.0.2 / 1.0.1 / 4.7.1 |
-| | @vueuse/core / @vueuse/nuxt | 14.3.0 |
-| | ufo / ofetch / unstorage | 1.6.4 / 1.5.1 / 1.17.5 |
-| Testing | vitest / @vitest/ui | 4.1.10 |
-| | @nuxt/test-utils | 4.1.0 |
-| | @vue/test-utils / happy-dom | 2.4.11 / 20.11.0 |
-| Lint / hooks | eslint / @antfu/eslint-config | 9.39.1 / 6.6.1 |
-| | eslint-plugin-better-tailwindcss / eslint-plugin-format | 4.6.1 / 2.0.1 |
-| | lint-staged / simple-git-hooks | 17.0.8 / 2.13.1 |
+| Area                       | Package                                                 | Version                |
+| -------------------------- | ------------------------------------------------------- | ---------------------- |
+| Runtime                    | node                                                    | 26.12.1                |
+| Package manager / monorepo | pnpm / turbo                                            | 10.25.0 / 2.10.5       |
+| Framework                  | nuxt                                                    | 4.6.4                  |
+|                            | vue + all `@vue/*` (override)                           | 3.5.44 (see section 6) |
+|                            | vue-router (override + direct)                          | 5.4.0                  |
+|                            | unhead / @unhead/vue (override)                         | 3.4.3                  |
+| Build                      | vite                                                    | 8.3.5                  |
+|                            | @vitejs/plugin-vue (override)                           | 6.0.10                 |
+| Types                      | typescript (override)                                   | 6.0.3                  |
+|                            | vue-tsc                                                 | 3.3.7                  |
+|                            | @types/node                                             | 26.1.2                 |
+| Styling                    | tailwindcss / @tailwindcss/vite                         | 4.3.3                  |
+|                            | tailwind-merge / clsx / class-variance-authority        | 3.6.0 / 2.1.1 / 0.7.1  |
+| UI (shadcn-vue stack)      | reka-ui                                                 | 2.10.1                 |
+|                            | vue-sonner / vaul-vue                                   | 2.0.9 / 0.4.1          |
+|                            | @tanstack/vue-table / @tanstack/vue-virtual             | 8.21.3 / 3.13.33       |
+|                            | @internationalized/date / @internationalized/number     | 3.12.2 / 3.6.7         |
+| Nuxt modules               | @nuxt/icon / @nuxt/image / @nuxt/fonts                  | 2.3.1 / 2.0.0 / 0.14.0 |
+|                            | @nuxtjs/color-mode                                      | 4.0.1                  |
+|                            | @nuxtjs/i18n                                            | 10.5.0                 |
+|                            | nuxt-viewport                                           | 2.4.0                  |
+|                            | nuxt-layers-utils                                       | 0.3.1                  |
+|                            | @nuxt/devtools (override)                               | 3.4.1                  |
+| State / utils              | pinia / @pinia/nuxt / pinia-plugin-persistedstate       | 4.0.2 / 1.0.1 / 4.7.1  |
+|                            | @vueuse/core / @vueuse/nuxt                             | 14.3.0                 |
+|                            | ufo / ofetch / unstorage                                | 1.6.4 / 1.5.1 / 1.17.5 |
+| Testing                    | vitest / @vitest/ui                                     | 4.1.10                 |
+|                            | @nuxt/test-utils                                        | 4.1.0                  |
+|                            | @vue/test-utils / happy-dom                             | 2.4.11 / 20.11.0       |
+| Lint / hooks               | eslint / @antfu/eslint-config                           | 9.39.1 / 6.6.1         |
+|                            | eslint-plugin-better-tailwindcss / eslint-plugin-format | 4.6.1 / 2.0.1          |
+|                            | lint-staged / simple-git-hooks                          | 17.0.8 / 2.13.1        |
 
 Newer upstream releases exist as of 2026-12-02: Nuxt **4.7.1** (depends on `vue ^3.5.46`) and Vue **3.5.46**.
 Going to 4.7.1 is fine for a template, but check its release notes and re-align the Vue family overrides to whatever Nuxt resolves.
@@ -106,6 +106,7 @@ Going to 4.7.1 is fine for a template, but check its release notes and re-align 
 
   For a fresh template, adopt the new defaults (no opt-outs) and only add an opt-out for a concrete breakage.
   Copy the block only when porting an existing codebase.
+
 - `tsconfig.json` only extends `./.nuxt/tsconfig.json` (layers: `./.playground/.nuxt/tsconfig.json`), and `postinstall` runs `nuxt prepare`.
 
 ## 5. Known gotchas on the way to 4.6
