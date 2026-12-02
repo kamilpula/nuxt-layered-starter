@@ -48,4 +48,15 @@ export default antfu({
       callees: ['classnames', 'clsx', 'ctl', 'cva', 'cx', 'cn'],
     },
   },
+}, {
+  files: ['pnpm-workspace.yaml'],
+  rules: {
+    // `minimumReleaseAgeExcludePrune` from antfu's defaults needs pnpm 11+, which pnpm 10 would silently ignore.
+    'pnpm/yaml-enforce-settings': ['error', {
+      settings: {
+        shellEmulator: true,
+        trustPolicy: 'no-downgrade',
+      },
+    }],
+  },
 })

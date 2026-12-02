@@ -1,0 +1,13 @@
+diff --git a/lib/utils/templateProcessor.js b/lib/utils/templateProcessor.js
+index 5e13bde164e670cf18eb324470a40bf967a9902f..403495387f93866044a8f694963c48c83a70ad66 100644
+--- a/lib/utils/templateProcessor.js
++++ b/lib/utils/templateProcessor.js
+@@ -20,7 +20,7 @@ export function templateProcessor() {
+     templateBodyVisitor,
+     scriptVisitor,
+   ) {
+-    const sourceCode = context.getSourceCode()
++    const sourceCode = context.sourceCode ?? context.getSourceCode()
+     const parserServices = sourceCode ? sourceCode.parserServices : context.parserServices
+ 
+     if (parserServices === null || parserServices.defineTemplateBodyVisitor == null) {
