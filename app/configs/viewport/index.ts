@@ -1,4 +1,4 @@
-import { ViewportBreakpoint } from '../../../types/enums'
+import { ViewportBreakpoint } from '../../../types/enums/viewport/ViewportBreakpoint.ts'
 
 // Values matching tailwindcss breakpoints
 export const viewportBreakpoints = {

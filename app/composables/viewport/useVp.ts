@@ -1,3 +1,4 @@
+import type { ViewportBreakpointValue } from '~~/types/enums'
 import { ViewportBreakpoint } from '~~/types/enums'
 
 const DEVICE_RANGES = {
@@ -6,7 +7,7 @@ const DEVICE_RANGES = {
   desktop: { breakpointStart: ViewportBreakpoint.LG },
 } as const
 
-function isDeviceBreakpointMet(device: { breakpointStart?: ViewportBreakpoint, breakpointEnd?: ViewportBreakpoint }): boolean {
+function isDeviceBreakpointMet(device: { breakpointStart?: ViewportBreakpointValue, breakpointEnd?: ViewportBreakpointValue }): boolean {
   const { isLessThan, isGreaterOrEquals } = useViewport()
 
   if (!device) {

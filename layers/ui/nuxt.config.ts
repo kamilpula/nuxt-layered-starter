@@ -1,5 +1,5 @@
-import { viewportBreakpoints } from '../../app/configs'
-import { ViewportBreakpoint } from '../../types/enums'
+import { viewportBreakpoints } from '../../app/configs/viewport/index.ts'
+import { ViewportBreakpoint } from '../../types/enums/viewport/ViewportBreakpoint.ts'
 
 export default defineNuxtConfig({
   // Main config

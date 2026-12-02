@@ -1,6 +1,6 @@
 import fs from 'node:fs'
 import { createResolver } from 'nuxt/kit'
-import { SupportedLocale } from '../../../types/enums'
+import { SupportedLocale } from '../../../types/enums/locale/SupportedLocale.ts'
 
 export default function localeResolver(basePath: string) {
   const LOCALES_DIR = 'i18n/translations'

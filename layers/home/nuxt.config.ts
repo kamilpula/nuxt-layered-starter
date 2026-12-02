@@ -1,4 +1,4 @@
-import localeResolver from '../../app/utils/locale/localeResolver'
+import localeResolver from '../../app/utils/locale/localeResolver.ts'
 
 export default defineNuxtConfig({
   // Main config
