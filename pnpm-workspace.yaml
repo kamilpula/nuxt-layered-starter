@@ -1,3 +1,5 @@
+shellEmulator: true
+
 supportedArchitectures:
   cpu:
     - x64
@@ -7,6 +9,8 @@ supportedArchitectures:
     - darwin
     - linuxmusl
     - current
+trustPolicy: no-downgrade
+
 catalog:
   '@antfu/eslint-config': 9.0.0
   '@nuxt/fonts': 0.14.0
