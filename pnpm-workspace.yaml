@@ -1,3 +1,70 @@
+supportedArchitectures:
+  cpu:
+    - x64
+    - arm64
+  os:
+    - win32
+    - darwin
+    - linuxmusl
+    - current
+catalog:
+  '@antfu/eslint-config': 9.0.0
+  '@nuxt/fonts': 0.14.0
+  '@nuxt/icon': 2.5.1
+  '@nuxt/image': 2.1.0
+  '@nuxtjs/color-mode': 4.0.1
+  '@nuxtjs/i18n': 10.6.0
+  '@nuxtjs/seo': 5.3.14
+  '@pinia/nuxt': 1.0.2
+  '@tailwindcss/vite': 4.3.3
+  '@types/node': 26.4.1
+  '@vueuse/core': 14.4.0
+  '@vueuse/nuxt': 14.4.0
+  class-variance-authority: 0.7.1
+  clsx: 2.1.1
+  eslint: 9.39.5
+  eslint-plugin-format: 2.0.1
+  eslint-plugin-quibble: 1.0.2
+  motion-v: 2.4.0
+  nuxt: 4.7.1
+  nuxt-auth-utils: 0.5.30
+  nuxt-layers-utils: 0.3.1
+  nuxt-viewport: 2.6.1
+  pinia: 4.0.3
+  pinia-plugin-persistedstate: 4.7.1
+  reka-ui: 2.10.4
+  tailwind-merge: 3.6.0
+  tailwindcss: 4.3.3
+  tailwindcss-animate: 1.0.7
+  tw-animate-css: 1.4.0
+  typescript: &typescript 6.0.3
+  unstorage: 1.17.6
+  vaul-vue: 0.4.1
+  vee-validate: 4.15.1
+  vite: 8.4.1
+  vue: &vue 3.5.46
+  vue-router: &vue-router 5.6.1
+  vue-sonner: 2.0.9
+  vue-tsc: 3.3.14
+
+# Keep a single copy of the Vue family; SSR can otherwise load a second `@vue/reactivity`.
+overrides:
+  '@unhead/vue': &unhead 3.5.5
+  '@vitejs/plugin-vue': 6.1.1
+  '@vue/compiler-core': *vue
+  '@vue/compiler-dom': *vue
+  '@vue/compiler-sfc': *vue
+  '@vue/compiler-ssr': *vue
+  '@vue/reactivity': *vue
+  '@vue/runtime-core': *vue
+  '@vue/runtime-dom': *vue
+  '@vue/server-renderer': *vue
+  '@vue/shared': *vue
+  typescript: *typescript
+  unhead: *unhead
+  vue: *vue
+  vue-router: *vue-router
+
 onlyBuiltDependencies:
   - '@parcel/watcher'
   - '@tailwindcss/oxide'
@@ -6,13 +73,3 @@ onlyBuiltDependencies:
   - simple-git-hooks
   - unrs-resolver
   - vue-demi
-
-supportedArchitectures:
-  os:
-    - win32
-    - darwin
-    - linuxmusl
-    - current
-  cpu:
-    - x64
-    - arm64
