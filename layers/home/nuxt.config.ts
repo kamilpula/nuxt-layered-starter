@@ -19,6 +19,8 @@ export default defineNuxtConfig({
 
   // Build
   future: {
-    compatibilityVersion: 4,
+    compatibilityVersion: 5,
   },
+
+  compatibilityDate: '2026-12-02',
 })

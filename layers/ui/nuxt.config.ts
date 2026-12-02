@@ -46,7 +46,12 @@ export default defineNuxtConfig({
     },
   },
 
-  compatibilityDate: '2024-04-03',
+  // Build
+  future: {
+    compatibilityVersion: 5,
+  },
+
+  compatibilityDate: '2026-12-02',
 
   // Dev
   telemetry: false,

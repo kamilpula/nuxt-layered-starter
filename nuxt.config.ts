@@ -99,12 +99,34 @@ export default defineNuxtConfig({
 
   vite: {
     optimizeDeps: {
+      include: [
+        'class-variance-authority',
+        'clsx',
+        'motion-v',
+        'reka-ui',
+        'tailwind-merge',
+        'vue-sonner',
+      ],
       exclude: ['vee-validate'],
     },
     plugins: [
       tailwindcss(),
     ],
   },
+
+  future: {
+    compatibilityVersion: 5,
+  },
+
+  experimental: {
+    asyncContext: true,
+    buildCache: true,
+    cookieStore: true,
+    normalizeComponentNames: true,
+    watcher: 'builder',
+  },
+
+  compatibilityDate: '2026-12-02',
 
   typescript: {
     strict: true,
