@@ -46,7 +46,9 @@ const uiIconVariants = cva('', {
 const SVG_MODE_PREFIXES = ['gr']
 
 const iconMode = computed(() => {
-  return SVG_MODE_PREFIXES.some(prefix => props.name.startsWith(prefix)) ? 'svg' : 'css'
+  return SVG_MODE_PREFIXES.some(prefix => props.name.startsWith(prefix))
+    ? 'svg'
+    : 'css'
 })
 </script>
 

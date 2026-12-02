@@ -79,7 +79,9 @@ const previewStyle = computed<CSSProperties>(() => {
   x = Math.min(Math.max(0, x), viewportWidth - previewWidth)
 
   const linkRect = preview.value.parentElement?.getBoundingClientRect()
-  const y = linkRect ? linkRect.top - previewHeight - offset : 0
+  const y = linkRect
+    ? linkRect.top - previewHeight - offset
+    : 0
 
   return {
     position: 'fixed',

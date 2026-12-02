@@ -20,7 +20,9 @@ function startAnimation() {
   isVisible.value = false
 
   setTimeout(() => {
-    const currentIndex = currentWord.value ? props.words.indexOf(currentWord.value) : -1
+    const currentIndex = currentWord.value
+      ? props.words.indexOf(currentWord.value)
+      : -1
     const nextWord = props.words[currentIndex + 1] || props.words[0]
 
     currentWord.value = nextWord
