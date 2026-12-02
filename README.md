@@ -73,3 +73,9 @@ bun run preview
 ```
 
 Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+
+## SSR memory
+
+Vue 3.5.32 reverted the SSR effect scope cleanup from 3.5.31 ([vuejs/core#14548](https://github.com/vuejs/core/pull/14548), reverted in [vuejs/core#14674](https://github.com/vuejs/core/pull/14674)), and no later 3.5.x release restores it.
+Vue 3.6 brings it back with SSR computed leak fixes ([vuejs/core#16013](https://github.com/vuejs/core/pull/16013), [vuejs/core#16114](https://github.com/vuejs/core/pull/16114)), but it is not supported by Nuxt 4 yet.
+SSR apps built from this template should be soak-tested for memory under load before going to production.
