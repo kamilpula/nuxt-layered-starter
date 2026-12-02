@@ -2,7 +2,10 @@
   "name": "nuxt-layered-starter",
   "type": "module",
   "private": true,
-  "packageManager": "pnpm@10.12.3",
+  "packageManager": "pnpm@10.25.0",
+  "engines": {
+    "node": ">=v26.12.1"
+  },
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev",

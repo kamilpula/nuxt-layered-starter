@@ -1,0 +1,18 @@
+onlyBuiltDependencies:
+  - '@parcel/watcher'
+  - '@tailwindcss/oxide'
+  - esbuild
+  - sharp
+  - simple-git-hooks
+  - unrs-resolver
+  - vue-demi
+
+supportedArchitectures:
+  os:
+    - win32
+    - darwin
+    - linuxmusl
+    - current
+  cpu:
+    - x64
+    - arm64
